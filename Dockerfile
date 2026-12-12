@@ -7,7 +7,7 @@ ARG LDNS_VERSION=1.9.2
 # renovate: datasource=docker depName=tonistiigi/xx versioning=docker
 ARG XX_VERSION=1.9.0
 # renovate: datasource=docker depName=alpine versioning=docker
-ARG ALPINE_VERSION=3.24
+ARG ALPINE_VERSION=3.25
 
 FROM --platform=$BUILDPLATFORM tonistiigi/xx:${XX_VERSION} AS xx
 
